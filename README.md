@@ -118,7 +118,7 @@ KeyPeek will read layout and keymap directly from the device for ZMK without req
 
 The desktop app supports RMK firmware built with the [Rynk](https://github.com/rmk-rs/rmk) protocol (version 0.3) and connected over USB. KeyPeek reads the layout and keymap directly from the device, and no additional firmware module is needed.
 
-RMK keyboards are read-only in KeyPeek. If you edit the keymap in another tool while KeyPeek is connected, KeyPeek reconnects to show the changes. Pressed keys are not shown while the keyboard is locked.
+RMK keyboards are read-only in KeyPeek. To customize the layout, use [Rynkbench](https://colonelpanic8.github.io/rynkbench/), a browser-based configurator for RMK keyboards that use Rynk. If you edit the keymap there or in another tool while KeyPeek is connected, KeyPeek reconnects to show the changes. Pressed keys are not shown while the keyboard is locked.
 
 ## Usage
 
